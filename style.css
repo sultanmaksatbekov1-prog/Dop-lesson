@@ -1,0 +1,56 @@
+.ball {
+  width: 100px;
+  height: 100px;
+  background: olive;
+  border-radius: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    transition: all 0.5s cubic-bezier(0.3, 1.5, 0.6, 2); */
+}
+
+body {
+  height: 100vh;
+  margin: 0;
+  background-color: rgb(42, 71, 168);
+  overflow: hidden;
+}
+
+.block {
+  display: flex;
+  gap: 20px;
+}
+
+span {
+  color: rgb(88, 8, 8);
+}
+
+button {
+  padding: 8px;
+  background-color: #3498db;
+  color: white;
+  /* Задаем плавный переход */
+  transition:
+    background-color 1s ease,
+    color 1s ease;
+}
+
+button:hover {
+  padding: 13px;
+  box-shadow: 5px 3px 3px darkblue;
+  background-color: #2980b9;
+  color: #f1c40f;
+  border-radius: 100px;
+}
+
+a {
+  text-decoration: double;
+}
+
+work-inner h2 {
+  color: #3498db;
+}
